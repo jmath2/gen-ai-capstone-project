@@ -1,0 +1,28 @@
+# Core data + utilities
+pandas
+numpy
+
+# Streamlit UI
+streamlit
+
+# Plotly visualizations
+plotly
+
+# LangChain ecosystem (modern LCEL-compatible)
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# Vector store
+faiss-cpu
+
+# OpenAI API
+openai
+
+# PDF ingestion
+pypdf
+
+# Ensure consistent behavior across environments
+tiktoken
